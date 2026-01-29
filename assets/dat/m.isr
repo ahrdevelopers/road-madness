@@ -1,0 +1,1146 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<stringresources>
+	<strings>
+
+		<string id="MUSIC">
+			<en>Music</en>
+			<es>Música</es>
+			<de>Musik</de>
+			<it>Musica</it>
+			<fr>Musique</fr>
+			<pt>Música</pt>
+			<ru>МУЗЫКА</ru>
+        </string>
+
+		<string id="SOUNDS">
+			<en>Sounds</en>
+			<es>Sonido</es>
+			<de>Ton</de>
+			<it>Sonoro</it>
+			<fr>Son</fr>
+			<pt>Som</pt>
+			<ru>ЗВУК</ru>
+        </string>
+
+		<string id="YES">
+			<en>YES</en>
+			<sk>ÁNO</sk>
+			<es>SÍ</es>
+			<de>JA</de>
+			<it>SÌ</it>
+			<fr>OUI</fr>
+			<ru>ДА</ru>
+			<pt>SIM</pt>
+			<nl>JA</nl>
+			<tr>EVET</tr>
+			<no>JA</no>
+        </string>
+
+		<string id="NO">
+			<en>NO</en>
+			<sk>NIE</sk>
+			<es>NO</es>
+			<de>NEIN</de>
+			<it>NO</it>
+			<fr>NON</fr>
+			<ru>Нет</ru>
+			<pt>NÃO</pt>
+			<nl>NEE</nl>
+			<tr>HAYIR</tr>
+			<no>NEI</no>
+        </string>
+
+		<string id="PLAY">
+			<en>PLAY</en>
+			<es>JUGAR</es>
+			<de>SPIELEN</de>
+			<it>GIOCA</it>
+			<fr>JOUER</fr>
+			<pt>JOGAR</pt>
+			<nl>SPELEN</nl>
+			<tr>OYNA</tr>
+			<no>SPILLE</no>
+			<ru>Играть</ru>
+        </string>
+
+		<string id="CONTINUE">
+			<en>Continue</en>
+			<de>Fortfahren</de>
+			<es>Continuar</es>
+			<fr>Continuer</fr>
+			<it>Continua</it>
+			<pt>Continuar</pt>
+			<ru>Продолжить</ru>
+        </string>
+
+		<string id="SETTINGS">
+			<en>SETTINGS</en>
+			<es>AJUSTES</es>
+			<de>EINSTELLUNGEN</de>
+			<it>IMPOSTAZIONI</it>
+			<fr>PARAMÈTRES</fr>
+			<pt>DEFINIÇÕES</pt>
+			<nl>INSTELLINGEN</nl>
+			<tr>AYARLAR</tr>
+			<no>INSTILLINGER</no>
+			<ru>НАСТРОЙКИ</ru>
+        </string>
+
+		<string id="INSTRUCTIONS">
+			<en>INSTRUCTIONS</en>
+			<es>INSTRUCCIONES</es>
+			<de>ANWEISUNGEN</de>
+			<it>ISTRUZIONI</it>
+			<fr>INSTRUCTIONS</fr>
+			<ru>ИНСТРУКЦИИ</ru>
+			<pt>INSTRUÇÕES</pt>
+			<nl>INSTRUCTIES</nl>
+			<tr>AÇIKLAMALAR</tr>
+			<no>INSTRUKSJONER</no>
+        </string>
+
+		<string id="ABOUT">
+			<en>ABOUT</en>
+			<es>INFORMACIÓN</es>
+			<de>INFO</de>
+			<it>INFO</it>
+			<fr>À PROPOS</fr>
+			<pt>ACERCA DE</pt>
+			<nl>OVER</nl>
+			<tr>HAKKINDA</tr>
+			<no>OM</no>
+        </string>
+
+		<string id="LEVEL">
+			<en>LEVEL</en>
+			<es>NIVEL</es>
+			<de>LEVEL</de>
+			<it>LIVELLO</it>
+			<fr>NIVEAU</fr>
+			<pt>NÍVEL</pt>
+			<ru>УРОВЕНЬ</ru>
+			<nl>LEVEL</nl>
+			<tr>BÖLÜM</tr>
+			<no>NIVÅ</no>
+        </string>
+
+        <string id="PROTECTION">
+            <en>Protection</en>
+            <es>Blindaje</es>
+            <de>Panzerung</de>
+            <fr>Blindage</fr>
+            <pt>Blindagem</pt>
+            <it>Corazza</it>
+            <ru>Защита</ru>
+			<nl>Bepantsering</nl>
+			<tr>Zırh</tr>
+			<no>Rustning</no>
+        </string>
+
+		<string id="MAGNET">
+			<en>Magnet</en>
+			<de>Magnet</de>
+			<es>Imán</es>
+			<fr>Aimant</fr>
+			<it>Magnete</it>
+			<pt>Magnético</pt>
+			<ru>Магнит</ru>
+			<nl>Magneet</nl>
+			<tr>Mıknatıs</tr>
+			<no>Magnet</no>
+        </string>
+
+		<string id="ROCKET">
+			<en>Rocket</en>
+			<de>Rakete</de>
+			<es>cohete</es>
+			<fr>roquette</fr>
+			<it>razzo</it>
+			<pt>foguete</pt>
+			<ru>ракета</ru>
+        </string>
+
+		<string id="NITRO">
+			<en>Nitro</en>
+			<de>Nitro</de>
+			<es>Nitro</es>
+			<fr>Nitro</fr>
+			<it>Nitro</it>
+			<pt>Nitro</pt>
+			<ru>Ускорение</ru>
+			<nl>Nitro</nl>
+			<tr>Nitro</tr>
+			<no>Nitro</no>
+        </string>
+
+		<string id="LASER">
+			<en>Laser</en>
+			<de>Laser</de>
+			<es>Laser</es>
+			<fr>Laser</fr>
+			<it>Laser</it>
+			<pt>Laser</pt>
+			<ru>Лазер</ru>
+			<nl>Laser</nl>
+			<tr>Lazer</tr>
+			<no>Laser</no>
+        </string>
+
+		<string id="DESC_ARMOR">
+			<en>Endure more damage</en>
+			<de>Du kannst mehr Schaden einstecken</de>
+			<es>Aguanta más daño</es>
+			<fr>Encaisse plus de dégâts</fr>
+			<it>Resiste a più danni</it>
+			<pt>Suportar mais danos</pt>
+			<ru>Выдержит больше урона</ru>
+			<nl>Verdraag meer schade</nl>
+			<tr>Daha fazla hasara dayan</tr>
+			<no>Tåle mer skade</no>
+        </string>
+
+		<string id="DESC_FRONT_GUN">
+			<en>Stronger front shooting</en>
+			<de>Du kannst stärker nach vorn schießen</de>
+			<es>Disparos frontales más potentes</es>
+			<fr>Tirs avant plus puissants</fr>
+			<it>Sparo frontale più potente</it>
+			<pt>Tiro frontal mais forte</pt>
+			<ru>Сильнее стрельба спереди</ru>
+			<nl>Sterker frontaal schieten</nl>
+			<tr>Ön tarafta daha güçlü</tr>
+			<no>Sterkere frontskyting</no>
+        </string>
+
+		<string id="DESC_SIDE_GUNS">
+			<en>Stronger side shots</en>
+			<de>Stärke Schüsse zu den Seiten</de>
+			<es>Disparos laterales más potentes</es>
+			<fr>Tirs latéraux plus puissants</fr>
+			<it>Spari laterali più potenti</it>
+			<pt>Tiros laterais mais fortes</pt>
+			<ru>Сильнее стрельба с бокового оружия</ru>
+			<nl>Sterker zijschieten</nl>
+			<tr>Yan taraflarda daha güçlü</tr>
+			<no>Sterkere sideskudd</no>
+        </string>
+
+		<string id="DESC_MAGNET">
+			<en>Longer lasting cash pulling</en>
+			<de>Länger andauernder Geldsog</de>
+			<es>Atrae el vehículo durante más tiempo</es>
+			<fr>Retrait d'argent plus long</fr>
+			<it>Il magnete per il denaro dura di più</it>
+			<pt>Dinheiro mais duradouro</pt>
+			<ru>Дольше собирает деньги</ru>
+			<nl>Langer durende cash pull</nl>
+			<tr>Para toplama daha uzun sürer</tr>
+			<no>Langvarig pengetrekk</no>
+        </string>
+
+		<string id="DESC_NITRO">
+			<en>Longer lasting nitro boost</en>
+			<de>Länger andauernder Nitroschub</de>
+			<es>El nitro dura más</es>
+			<fr>Boost de nitro plus long</fr>
+			<it>Il turbo nitro dura di più</it>
+			<pt>Impulso nitro mais duradouro</pt>
+			<ru>Более продолжительное ускорение</ru>
+			<nl>Langer durende nitro boost</nl>
+			<tr>Nitro takviyesi daha uzun sürer</tr>
+			<no>Langvarig nitroboost</no>
+        </string>
+
+		<string id="DESC_LASER">
+			<en>Longer lasting laser gun</en>
+			<de>Länger schießendes Lasergeschütz</de>
+			<es>El láser dura más</es>
+			<fr>Pistolet laser plus long</fr>
+			<it>La pistola laser dura di più</it>
+			<pt>Pistola laser mais duradoura</pt>
+			<ru>Более продолжительная работа лазерной пушк</ru>
+			<nl>Langer durende laser gun</nl>
+			<tr>Lazer silahı daha uzun sürer</tr>
+			<no>Langvarig laserpistol</no>
+        </string>
+
+		<string id="INSTR" index="101">
+			<en>Hold your finger on the screen\n and swipe left and right\n to move your car.</en>
+			<de>Halt deinen Finger auf den Bildschirm\n und wische nach links und rechts, \num dein Auto zu bewegen.</de>
+			<es>Mantén el dedo en la pantalla\n y desliza a izquierda y derecha para\n mover el vehículo.</es>
+			<fr>Maintenez votre doigt appuyé sur\n l'écran et balayez à gauche et à droite\n pour déplacer votre voiture.</fr>
+			<it>Tieni il dito sullo schermo e scorri\n verso sinistra e verso destra\n per spostare la tua auto.</it>
+			<pt>Mantenha seu dedo na tela e deslize\n para a esquerda e para a direita\n para mover o carro.</pt>
+			<ru>Коснись пальцем экрана\n и проведи влево или вправо,\n чтобы управлять машиной.</ru>
+			<nl>Houd je vinger op het scherm\n en swipe naar rechts en naar links\n om je auto te verplaatsen.</nl>
+			<tr>Parmağını ekranda tut\n ve sağa ve sola çekerek\n arabanı sür</tr>
+			<no>Hold fingeren på skjermen\n og sveip til venstre og høyre\n for å flytte bilen din.</no>
+        </string>
+
+		<string id="GMOVR_DIST" index="95">
+			<en>Distance bonus</en>
+			<de>Streckenlängenbonus</de>
+			<es>Bonificación de distancia</es>
+			<fr>Bonus de distance</fr>
+			<it>Bonus distanza</it>
+			<pt>Bônus de distância</pt>
+			<ru>Бонус за расстояние</ru>
+			<nl>Afstandsbonus</nl>
+			<tr>Mesafe bonusu</tr>
+			<no>Avstandsbonus</no>
+        </string>
+
+		<string id="GMOVR_ENEMIES" index="95">
+			<en>Enemies down</en>
+			<de>Ausgeschaltete Gegner</de>
+			<es>Enemigos derribados</es>
+			<fr>Ennemis abattus</fr>
+			<it>Nemici giù</it>
+			<pt>Inimigos derrotados</pt>
+			<ru>Убитых врагов</ru>
+			<nl>Vijanden neergehaald</nl>
+			<tr>Yenilen düşmanlar</tr>
+			<no>Fiender ned</no>
+        </string>
+
+		<string id="GMOVR_BOSSES" index="95">
+			<en>Bosses down</en>
+			<de>Ausgeschaltete Bosse</de>
+			<es>Jefes vencidos</es>
+			<fr>Boss abattus</fr>
+			<it>Boss giù</it>
+			<pt>Chefes derrotados</pt>
+			<ru>Убитых боссов</ru>
+			<nl>Bazen neergehaald</nl>
+			<tr>Yenilen baş düşmanlar</tr>
+			<no>Sjefer ned</no>
+        </string>
+
+		<string id="GMOVR_TOTAL" index="95">
+			<en>Total</en>
+			<de>Gesamt</de>
+			<es>Total</es>
+			<fr>Total</fr>
+			<it>Totale</it>
+			<pt>Total</pt>
+			<ru>Итог</ru>
+			<nl>Totaal</nl>
+			<tr>Toplam</tr>
+			<no>Total</no>
+        </string>
+
+		<string id="METERS" index="95">
+			<en>meters</en>
+			<de>Meter</de>
+			<es>metros</es>
+			<fr>mètres</fr>
+			<it>metri</it>
+			<pt>metros</pt>
+			<ru>метры</ru>
+			<nl>meters</nl>
+			<tr>metre</tr>
+			<no>meter</no>
+        </string>
+
+		<string id="PAUSE" index="95">
+			<en>PAUSE</en>
+			<de>PAUSE</de>
+			<es>PAUSA</es>
+			<fr>PAUSE</fr>
+			<it>PAUSA</it>
+			<pt>PAUSA</pt>
+			<ru>ПАУЗА</ru>
+			<nl>PAUZE</nl>
+			<tr>MOLA</tr>
+			<no>PAUSE</no>
+        </string>
+
+		<string id="PAUSED">
+			<en>Paused</en>
+			<de>Pause</de>
+			<es>En pausa</es>
+			<fr>En pause</fr>
+			<it>Pausa</it>
+			<pt>Pausado</pt>
+			<ru>Пауза</ru>
+        </string>
+
+		<string id="LOCKED" index="95">
+			<en>LOCKED</en>
+			<de>VERSCHLOSSEN</de>
+			<es>BLOQUEADO</es>
+			<fr>FERMÉ</fr>
+			<it>BLOCCATO</it>
+			<pt>BLOQUEADO</pt>
+			<ru>ЗАБ.</ru>
+			<nl>VERGRENDELD</nl>
+			<tr>KİLİTLİ</tr>
+			<no>LÅST</no>
+		</string>
+
+		<string id="FINISH_ONBOARDING">
+			<en>Finish Onboarding</en>
+			<de>Onboarding beenden</de>
+			<es>Terminar el Onboarding</es>
+			<fr>Terminer l'embarquement</fr>
+			<it>Finisci l'imbarco</it>
+			<pt>Acabamento a bordo</pt>
+			<ru>Завершить посадку</ru>
+        </string>
+
+		<string id="UPGRADE_YOUR_CAR">
+			<en>Upgrade your car</en>
+			<de>Verbessere dein Auto</de>
+			<es>Mejora tu coche	</es>
+			<fr>Améliorer votre voiture</fr>
+			<it>Potenzia la tua auto</it>
+			<pt>Atualize seu carro</pt>
+			<ru>Улучшить свой автомобиль</ru>
+        </string>
+
+		<string id="BEAT_FIRST_BOSS">
+			<en>Beat first Boss</en>
+			<de>Ersten Boss besiegen</de>
+			<es>Vence al primer jefe</es>
+			<fr>Battre le premier Boss</fr>
+			<it>Sconfiggi il primo boss</it>
+			<pt>Derrote first Boss</pt>
+			<ru>Победите первого босса</ru>
+        </string>
+
+		<string id="UNLOCK_FIRST_POWERUP">
+			<en>Unlock first powerup</en>
+			<de>Erstes Powerup freischalten</de>
+			<es>Desbloquear el primer potenciador</es>
+			<fr>Débloquer le premier powerup</fr>
+			<it>Sblocca il primo potenziamento</it>
+			<pt>Desbloquear primeiro powerup</pt>
+			<ru>Разблокируйте первый бонусный элемент</ru>
+        </string>
+
+		<string id="BEAT_FINAL_BOSS">
+			<en>Beat Mr.Inferno</en>
+			<de>Besiege Mr.Inferno</de>
+			<es>Vence a Mr.Inferno</es>
+			<fr>Battre Mr.Inferno</fr>
+			<it>Sconfiggi Mr.Inferno</it>
+			<pt>Bater Mr.Inferno</pt>
+			<ru>Победить Мистер Инферно</ru>
+        </string>
+
+		<string id="HEAL_X_TIMES">
+			<en>Heal XXX times</en>
+			<de>XXX Mal heilen</de>
+			<es>Curar XXX veces</es>
+			<fr>Se soigner XXX fois</fr>
+			<it>Guarisci XXX volte</it>
+			<pt>Curar XXX vezes</pt>
+			<ru>Вылечиться XXX раз</ru>
+        </string>
+
+		<string id="NITRO_X_TIMES">
+			<en>Use Nitro XXX times</en>
+			<de>Nitro XXX mal benutzen</de>
+			<es>Usar Nitro XXX veces</es>
+			<fr>Utiliser Nitro XXX fois</fr>
+			<it>Usa Nitro XXX volte</it>
+			<pt>Use Nitro XXX vezes</pt>
+			<ru>Использовать нитро XXX раз</ru>
+        </string>
+
+		<string id="LASER_X_TIMES">
+			<en>Use Laser XXX times</en>
+			<de>Laser XXX mal benutzen</de>
+			<es>Usar Láser XXX veces</es>
+			<fr>Utiliser Laser XXX fois</fr>
+			<it>Usa il laser XXX volte</it>
+			<pt>Use o Laser XXX vezes</pt>
+			<ru>Использовать лазер XXX раз</ru>
+        </string>
+
+		<string id="REVIVE_X_TIMES">
+			<en>Revive XXX times</en>
+			<de>Wiederbeleben XXX mal</de>
+			<es>Revivir XXX veces</es>
+			<fr>Revivre XXX fois</fr>
+			<it>Rivivere XXX volte</it>
+			<pt>Reviver XXX tempos</pt>
+			<ru>Оживить XXX раз</ru>
+        </string>
+
+		<string id="ROCKETS_X_TIMES">
+			<en>Use rockets XXX times</en>
+			<de>Raketen verwenden XXX mal</de>
+			<es>Usar cohetes XXX veces</es>
+			<fr>Utiliser les fusées XXX fois</fr>
+			<it>Usa i razzi XXX volte</it>
+			<pt>Usar foguetes XXX vezes</pt>
+			<ru>Использовать ракеты XXX раз</ru>
+        </string>
+
+		<string id="KM">
+			<en>km</en>
+			<de>km</de>
+			<es>km</es>
+			<fr>km</fr>
+			<it>km</it>
+			<pt>km</pt>
+			<ru>км</ru>
+        </string>
+
+        <string id="M">
+			<en>m</en>
+			<de>m</de>
+			<es>m</es>
+			<fr>m</fr>
+			<it>m</it>
+			<pt>m</pt>
+			<ru>м</ru>
+        </string>
+
+		<string id="TRAVEL_X_KM">
+			<en>Travel XXX km</en>
+			<de>Reisen XXX km</de>
+			<es>Recorrido XXX km</es>
+			<fr>Voyage XXX km</fr>
+			<it>Viaggiare XXX km</it>
+			<pt>Percurso XXX km</pt>
+			<ru>Проехать XXX км</ru>
+        </string>
+
+		<string id="DESTROY_X_CARS">
+			<en>Destroy XXX cars</en>
+			<de>Zerstöre XXX Autos</de>
+			<es>Destruye XXX coches</es>
+			<fr>Détruire XXX voitures</fr>
+			<it>Distruggi XXX auto</it>
+			<pt>Destrua XXX carros</pt>
+			<ru>Уничтожьте XXX машин</ru>
+			<nl>Vernietig XXX auto's</nl>
+			<tr>XXX araba yok et</tr>
+			<no>Ødelegg XXX biler</no>
+        </string>
+
+		<string id="UPGRADE_CAR_TO_MAX">
+			<en>Upgrade your car to maximum</en>
+			<de>Rüste dein Auto auf das Maximum auf</de>
+			<es>Mejora tu coche al máximo</es>
+			<fr>Améliorer votre voiture au maximum</fr>
+			<it>Potenzia la tua auto al massimo</it>
+			<pt>Atualize seu carro ao máximo</pt>
+			<ru>Улучшите свой автомобиль до максимума</ru>
+        </string>
+
+		<string id="UNLOCK_NEW_CAR">
+			<en>Unlock a new car</en>
+			<de>Schalte ein neues Auto frei</de>
+			<es>Desbloquear un nuevo coche</es>
+			<fr>Débloquer une nouvelle voiture</fr>
+			<it>Sblocca una nuova auto</it>
+			<pt>Desbloquear um carro novo</pt>
+			<ru>Разблокировать новый автомобиль</ru>
+        </string>
+
+		<string id="COLLECTED">
+			<en>Collected</en>
+			<de>Gesammelt</de>
+			<es>Recogido</es>
+			<fr>Collecté</fr>
+			<it>Raccolta</it>
+			<pt>Coletado</pt>
+			<ru>Собрано</ru>
+        </string>
+
+		<string id="COLLECT">
+			<en>COLLECT</en>
+			<de>SAMMELN</de>
+			<es>RECOGER</es>
+			<fr>RÉCUPÉRER</fr>
+			<it>RACCOGLI</it>
+			<pt>COLECIONAR</pt>
+			<ru>Собрать</ru>
+        </string>
+
+		<string id="WANTED">
+			<en>Wanted</en>
+			<de>Gesucht</de>
+			<es>Se busca</es>
+			<fr>Recherché</fr>
+			<it>Ricercato</it>
+			<pt>Procura-se</pt>
+			<ru>Разыскивается</ru>
+        </string>
+
+		<string id="DEFEATED">
+			<en>Defeated</en>
+			<de>Besiegt</de>
+			<es>Derrotado</es>
+			<fr>Vaincu</fr>
+			<it>Sconfitto</it>
+			<pt>Derrotado</pt>
+			<ru>Побежден</ru>
+        </string>
+
+		<string id="REWARD">
+			<en>Reward</en>
+			<de>Belohnung</de>
+			<es>Recompensa</es>
+			<fr>Récompense</fr>
+			<it>Ricompensa</it>
+			<pt>Recompensa</pt>
+			<ru>Вознаграждение</ru>
+        </string>
+
+		<string id="HEAL">
+			<en>Heal</en>
+			<de>Heilen</de>
+			<es>Curar</es>
+			<fr>Soigner</fr>
+			<it>Guarigione</it>
+			<pt>Curar</pt>
+			<ru>Вылечить</ru>
+        </string>
+
+		<string id="GAME_OVER">
+			<en>Game Over</en>
+			<de>Game over</de>
+			<es>Fin del juego</es>
+			<fr>Partie terminée</fr>
+			<it>Game over</it>
+			<pt>Fim de jogo</pt>
+			<ru>ИГРА ОКОНЧЕНА!</ru>
+        </string>
+
+		<string id="GAME_RESULT">
+			<en>Game result</en>
+			<de>Spielergebnis</de>
+			<es>Resultado del juego</es>
+			<fr>Résultat du jeu</fr>
+			<it>Risultato del gioco</it>
+			<pt>Resultado do jogo</pt>
+			<ru>Результат игры</ru>
+        </string>
+
+		<string id="VEHICLES_DOWN">
+			<en>Vehicles down</en>
+			<de>Fahrzeuge unten</de>
+			<es>Vehículos abajo</es>
+			<fr>Véhicules à terre</fr>
+			<it>Veicoli giù</it>
+			<pt>Veículos em queda</pt>
+			<ru>Транспортные средства</ru>
+        </string>
+
+		<string id="DISTANCE_BONUS">
+			<en>Distance bonus</en>
+			<de>Streckenlängenbonus</de>
+			<es>Bonificación de distancia</es>
+			<fr>Bonus de distance</fr>
+			<it>Bonus distanza</it>
+			<pt>Bônus de distância</pt>
+			<ru>Бонус за расстояние</ru>
+			<nl>Afstandsbonus</nl>
+			<tr>Mesafe bonusu</tr>
+			<no>Avstandsbonus</no>
+        </string>
+
+		<string id="BOSSES_DOWN">
+			<en>Bosses down</en>
+			<de>Ausgeschaltete Bosse</de>
+			<es>Jefes vencidos</es>
+			<fr>Boss abattus</fr>
+			<it>Boss giù</it>
+			<pt>Chefes derrotados</pt>
+			<ru>Убитых боссов</ru>
+			<nl>Bazen neergehaald</nl>
+			<tr>Yenilen baş düşmanlar</tr>
+			<no>Sjefer ned</no>
+        </string>
+
+		<string id="TOTAL">
+			<en>Total</en>
+			<de>Gesamt</de>
+			<es>Total</es>
+			<fr>Total</fr>
+			<it>Totale</it>
+			<pt>Total</pt>
+			<ru>Итог</ru>
+			<nl>Totaal</nl>
+			<tr>Toplam</tr>
+			<no>Total</no>
+        </string>
+
+        <string id="TAP_TO_PLAY">
+            <en>Tap to Start</en>
+            <es>Toca para comenzar</es>
+            <de>Tippe, zum Starten</de>
+            <it>Tocca per iniziare</it>
+            <fr>Touchez pour commencer</fr>
+            <ru>Нажмите, чтобы начать</ru>
+            <pt>Toque para Iniciar</pt>
+            <nl></nl>
+            <no></no>
+        </string>
+
+		<string id="TAP_TO_MOVE">
+			<en>Tap and hold to move</en>
+			<de>Tippen und halten Sie zum Bewegen</de>
+			<es>Mantén pulsado para moverte</es>
+			<fr>Tapez et maintenez pour bouger</fr>
+			<it>Toccare e tenere premuto per muoversi</it>
+			<pt>Bater e segurar para mover</pt>
+			<ru>Нажмите и удерживайте для перемещения</ru>
+        </string>
+
+		<string id="MAGNET">
+			<en>Magnet</en>
+			<de>Magnet</de>
+			<es>Imán</es>
+			<fr>Aimant</fr>
+			<it>Magnete</it>
+			<pt>Magnético</pt>
+			<ru>Магнит</ru>
+			<nl>Magneet</nl>
+			<tr>Mıknatıs</tr>
+			<no>Magnet</no>
+        </string>
+
+		<string id="NITRO">
+			<en>Nitro</en>
+			<de>Nitro</de>
+			<es>Nitro</es>
+			<fr>Nitro</fr>
+			<it>Nitro</it>
+			<pt>Nitro</pt>
+			<ru>Ускорение</ru>
+			<nl>Nitro</nl>
+			<tr>Nitro</tr>
+			<no>Nitro</no>
+        </string>
+
+		<string id="LASER">
+			<en>Laser</en>
+			<de>Laser</de>
+			<es>Laser</es>
+			<fr>Laser</fr>
+			<it>Laser</it>
+			<pt>Laser</pt>
+			<ru>Лазер</ru>
+			<nl>Laser</nl>
+			<tr>Lazer</tr>
+			<no>Laser</no>
+        </string>
+
+		<string id="HEAL">
+			<en>Heal</en>
+			<de>Heilen</de>
+			<es>Curar</es>
+			<fr>Soigner</fr>
+			<it>Guarigione</it>
+			<pt>Curar</pt>
+			<ru>Вылечить</ru>
+        </string>
+
+		<string id="RAPIDSHOT">
+			<en>Rapidshot</en>
+			<de>Schnellschuss</de>
+			<es>Rapidshot</es>
+			<fr>Rapidshot</fr>
+			<it>Colpo rapido</it>
+			<pt>Rapidshot</pt>
+			<ru>Быстрый\nвыстрел</ru>
+        </string>
+
+		<string id="FRONT_GUN">
+			<en>Front gun</en>
+			<de>Frontwaffe</de>
+			<es>Metralleta\ndelantera</es>
+			<fr>Pistolet\navant</fr>
+			<it>Pistola\nfrontale</it>
+			<pt>Arma\ndianteira</pt>
+			<ru>Оружие\nспереди</ru>
+			<nl>Frontaal\nwapen</nl>
+			<tr>Ön silah</tr>
+			<no>Frontpistol</no>
+        </string>
+
+		<string id="SIDE_GUNS">
+			<en>Side guns</en>
+			<de>Seitenwaffen</de>
+			<es>Metralletas\nlaterales</es>
+			<fr>Pistolets\nlatéraux</fr>
+			<it>Pistole\nlaterali</it>
+			<pt>Armas\nlaterais</pt>
+			<ru>Боковое\nоружие</ru>
+			<nl>Zijwapen</nl>
+			<tr>Yan silah</tr>
+			<no>Sidepistoler</no>
+        </string>
+
+		<string id="REACH_X_KM">
+			<en>Reach XXX km</en>
+			<de>Reichweite XXX km</de>
+			<es>Alcance XXX km</es>
+			<fr>Portée XXX km</fr>
+			<it>Portata XXX km</it>
+			<pt>Alcance XXX km</pt>
+			<ru>Протяженность XXX км</ru>
+        </string>
+
+		<string id="REACH_LEVEL_X">
+			<en>Reach Level XXX</en>
+			<de>Erreiche Level XXX</de>
+			<es>Alcanza el nivel XXX</es>
+			<fr>Atteindre le niveau XXX</fr>
+			<it>Raggiungi il livello XXX</it>
+			<pt>Alcance o nível XXX </pt>
+			<ru>Получите XXX уровень</ru>
+			<nl>Haal level XXX</nl>
+			<tr>XXX Bölüme Ulaş</tr>
+			<no>Nå nivå XXX</no>
+        </string>
+
+		<string id="DRIVE_X_KM">
+			<en>Drive XXX km</en>
+			<de>Fahre XXX km</de>
+			<es>Conduce XXX km</es>
+			<fr>Parcourir XXX km</fr>
+			<it>Guida per XXX km</it>
+			<pt>Dirija XXX km</pt>
+			<ru>Проехать XXX км</ru>
+			<nl>Rijd XXX km</nl>
+			<tr>XXX km sür</tr>
+			<no>Kjør XXX km</no>
+        </string>
+
+		<string id="DESTROY_X_CARS">
+			<en>Destroy XXX cars</en>
+			<de>Zerstöre XXX Autos</de>
+			<es>Destruye XXX coches</es>
+			<fr>Détruire XXX voitures</fr>
+			<it>Distruggi XXX auto</it>
+			<pt>Destrua XXX carros</pt>
+			<ru>Уничтожьте XXX машин</ru>
+			<nl>Vernietig XXX auto's</nl>
+			<tr>XXX araba yok et</tr>
+			<no>Ødelegg XXX biler</no>
+        </string>
+
+		<string id="DESTROY_X_POLICE_CARS">
+			<en>Destroy XXX police cars</en>
+			<de>Zerstöre XXX Polizeiautos</de>
+			<es>Destruye XXX coches\n de policía</es>
+			<fr>Détruire XXX voitures\n de police</fr>
+			<it>Distruggi XXX volanti\n della polizia</it>
+			<pt>Destrua XXX viaturas\n policiais</pt>
+			<ru>Уничтожьте\n XXX полицейских машин</ru>
+			<nl>Vernietig XXX politieauto's</nl>
+			<tr>XXX polis arabası yok et</tr>
+			<no>Ødelegg XXX politibiler</no>
+        </string>
+
+		<string id="USE_X_BOOSTERS">
+			<en>Use XXX boosters</en>
+			<de>Verwende XXX Booster</de>
+			<es>Usa XXX potenciadores</es>
+			<fr>Utiliser XXX bonus</fr>
+			<it>Usa XXX potenziamenti</it>
+			<pt>Use um aumento de XXX</pt>
+			<ru>Используйте XXX усилителей</ru>
+			<nl>Gebruik XXX boosters</nl>
+			<tr>XXX takviye kullan</tr>
+			<no>Bruk XXX boosters</no>
+        </string>
+
+        <string id="REVIVE_XXX_TIMES">
+			<en>Revive XXX times</en>
+			<de>Wiederbeleben XXX mal</de>
+			<es>Revivir XXX veces</es>
+			<fr>Revivre XXX fois</fr>
+			<it>Rivivere XXX volte</it>
+			<pt>Reviver XXX tempos</pt>
+			<ru>Оживить XXX times</ru>
+        </string>
+
+        <string id="HEAL_XXX_TIMES">
+			<en>Heal XXX times</en>
+			<de>XXX Mal heilen</de>
+			<es>Curar XXX veces</es>
+			<fr>Se soigner XXX fois</fr>
+			<it>Guarisci XXX volte</it>
+			<pt>Curar XXX vezes</pt>
+			<ru>Вылечиться XXX раз</ru>
+        </string>
+
+        <string id="BEAT_MR_INFERNO">
+			<en>Beat Mr.Inferno</en>
+			<de>Besiege Mr.Inferno</de>
+			<es>Vence a Mr.Inferno</es>
+			<fr>Battre Mr.Inferno</fr>
+			<it>Sconfiggi Mr.Inferno</it>
+			<pt>Bater Mr.Inferno</pt>
+			<ru>Победить Мистер Инферно</ru>
+        </string>
+
+        <string id="REVIVE">
+			<en>Revive?</en>
+			<de>Wiederbeleben?</de>
+			<es>¿Resucitar?</es>
+			<fr>Ressusciter?</fr>
+			<it>Rianima?</it>
+			<pt>Reviver?</pt>
+			<ru>Оживить?</ru>
+        </string>
+
+        <string id="NEW_BEST">
+			<en>New best</en>
+			<de>Neue Bestleistung</de>
+			<es>Nuevo récord</es>
+			<fr>Nouveau record</fr>
+			<it>Nuovo record</it>
+			<pt>Melhor nova posição</pt>
+			<ru>новый лучший</ru>
+        </string>
+
+        <string id="DOUBLE_REWARD">
+			<en>Double your reward!</en>
+			<de>Verdopple deine Belohnung!</de>
+			<es>¡Dobla tu recompensa!</es>
+			<fr>Doublez votre récompense!</fr>
+			<it>Raddoppia la tua ricompensa!</it>
+			<pt>Duplique sua recompensa!</pt>
+			<ru>Удвойте вознаграждение!</ru>
+        </string>
+
+        <string id="MAX">
+			<en>Max</en>
+			<de>Max.</de>
+			<es>Máx.</es>
+			<fr>Max</fr>
+			<it>Max</it>
+			<pt>Máx</pt>
+			<ru>Макс.</ru>
+        </string>
+
+        <string id="UNLOCK">
+			<en>Unlock</en>
+			<de>freischalten</de>
+			<es>Desbloquear</es>
+			<fr>Déverrouiller</fr>
+			<it>Sblocca</it>
+			<pt>Desbloquear</pt>
+			<ru>Разблокировать</ru>
+        </string>
+
+        <string id="MR_WHITE">
+			<en>Mr. White</en>
+			<de>Mr. White</de>
+			<es>Mr. White</es>
+			<fr>Mr. White</fr>
+			<it>Mr. White</it>
+			<pt>Mr. White</pt>
+			<ru>Г-н Уайт</ru>
+        </string>
+
+        <string id="ARCHER">
+			<en>Archer</en>
+			<de>Archer</de>
+			<es>Archer</es>
+			<fr>Archer</fr>
+			<it>Archer</it>
+			<pt>Archer</pt>
+			<ru>Арчер</ru>
+        </string>
+
+        <string id="MS_FAST">
+			<en>Ms. Fast</en>
+			<de>Ms. Fast</de>
+			<es>Ms. Fast</es>
+			<fr>Ms. Fast</fr>
+			<it>Ms. Fast</it>
+			<pt>Ms. Fast</pt>
+			<ru>Г-жа Фаст</ru>
+        </string>
+
+        <string id="LORD_DESTROYER">
+			<en>Lord Destroyer</en>
+			<de>Lord Destroyer</de>
+			<es>Lord Destroyer</es>
+			<fr>Lord Destroyer</fr>
+			<it>Lord Destroyer</it>
+			<pt>Lord Destroyer</pt>
+			<ru>Лорд Разрушитель</ru>
+        </string>
+
+        <string id="SNAKE">
+			<en>Snake</en>
+			<de>Snake</de>
+			<es>Snake</es>
+			<fr>Snake</fr>
+			<it>Snake</it>
+			<pt>Snake</pt>
+			<ru>Змея</ru>
+        </string>
+
+        <string id="RAT_KING">
+			<en>Rat King</en>
+			<de>Rat King</de>
+			<es>Rat King</es>
+			<fr>Rat King</fr>
+			<it>Rat King</it>
+			<pt>Rat King</pt>
+			<ru>Крысиный король</ru>
+        </string>
+
+        <string id="THE_HAMMER">
+			<en>The Hammer</en>
+			<de>The Hammer</de>
+			<es>The Hammer</es>
+			<fr>The Hammer</fr>
+			<it>The Hammer</it>
+			<pt>The Hammer</pt>
+			<ru>Молот</ru>
+        </string>
+
+        <string id="THE_PIRATE">
+			<en>The Pirate</en>
+			<de>The Pirate</de>
+			<es>The Pirate</es>
+			<fr>The Pirate</fr>
+			<it>The Pirate</it>
+			<pt>The Pirate</pt>
+			<ru>Пират</ru>
+        </string>
+
+        <string id="SIR_SKELETON">
+			<en>Sir Skeleton</en>
+			<de>Sir Skeleton</de>
+			<es>Sir Skeleton</es>
+			<fr>Sir Skeleton</fr>
+			<it>Sir Skeleton</it>
+			<pt>Sir Skeleton</pt>
+			<ru>Сэр Скелет</ru>
+        </string>
+
+        <string id="GIDEON">
+			<en>Gideon</en>
+			<de>Gideon</de>
+			<es>Gideon</es>
+			<fr>Gideon</fr>
+			<it>Gideon</it>
+			<pt>Gideon</pt>
+			<ru>Гидеон</ru>
+        </string>
+
+        <string id="DWAYNE">
+			<en>Dwayne</en>
+			<de>Dwayne</de>
+			<es>Dwayne</es>
+			<fr>Dwayne</fr>
+			<it>Dwayne</it>
+			<pt>Dwayne</pt>
+			<ru>Дуэйн</ru>
+        </string>
+
+        <string id="OTAKTAY">
+			<en>Otaktay</en>
+			<de>Otaktay</de>
+			<es>Otaktay</es>
+			<fr>Otaktay</fr>
+			<it>Otaktay</it>
+			<pt>Otaktay</pt>
+			<ru>Отактай</ru>
+        </string>
+
+        <string id="THE_WOLF">
+			<en>The Wolf</en>
+			<de>The Wolf</de>
+			<es>The Wolf</es>
+			<fr>The Wolf</fr>
+			<it>The Wolf</it>
+			<pt>The Wolf</pt>
+			<ru>Волк</ru>
+        </string>
+
+        <string id="ROUNCEY">
+			<en>Rouncey</en>
+			<de>Rouncey</de>
+			<es>Rouncey</es>
+			<fr>Rouncey</fr>
+			<it>Rouncey</it>
+			<pt>Rouncey</pt>
+			<ru>Раунси</ru>
+        </string>
+
+        <string id="RHINO">
+			<en>Rhino</en>
+			<de>Rhino</de>
+			<es>Rhino</es>
+			<fr>Rhino</fr>
+			<it>Rhino</it>
+			<pt>Rhino</pt>
+			<ru>Носорог</ru>
+        </string>
+
+        <string id="JOKER">
+			<en>Joker</en>
+			<de>Joker</de>
+			<es>Joker</es>
+			<fr>Joker</fr>
+			<it>Joker</it>
+			<pt>Joker</pt>
+			<ru>Джокер</ru>
+        </string>
+
+        <string id="FREAK">
+			<en>Freak</en>
+			<de>Freak</de>
+			<es>Freak</es>
+			<fr>Freak</fr>
+			<it>Freak</it>
+			<pt>Freak</pt>
+			<ru>Фрик</ru>
+        </string>
+
+        <string id="THE_PRINCE">
+			<en>The Prince</en>
+			<de>The Prince</de>
+			<es>The Prince</es>
+			<fr>The Prince</fr>
+			<it>The Prince</it>
+			<pt>The Prince</pt>
+			<ru>Принц</ru>
+        </string>
+
+        <string id="SHADE">
+			<en>Shade</en>
+			<de>Shade</de>
+			<es>Shade</es>
+			<fr>Shade</fr>
+			<it>Shade</it>
+			<pt>Shade</pt>
+			<ru>Шейд</ru>
+        </string>
+
+        <string id="MR_INFERNO">
+			<en>Mr. Inferno</en>
+			<de>Mr. Inferno</de>
+			<es>Mr. Inferno</es>
+			<fr>Mr. Inferno</fr>
+			<it>Mr. Inferno</it>
+			<pt>Mr. Inferno</pt>
+			<ru>Г-н Инферно</ru>
+        </string>
+
+        <string id="VOID">
+			<en></en>
+			<de></de>
+			<es></es>
+			<fr></fr>
+			<it></it>
+			<pt></pt>
+			<ru></ru>
+        </string>
+
+	</strings>
+</stringresources>
